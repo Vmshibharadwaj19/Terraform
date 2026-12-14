@@ -7,7 +7,7 @@
 *.tfstate.backup
 
 # Sensitive variables
-*.tfvars
+
 *.tfvars.json
 
 # Keep .terraform.lock.hcl tracked
